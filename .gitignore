@@ -1,0 +1,12 @@
+.DS_Store
+~$*
+.ipynb_checkpoints/
+__pycache__/
+.Rhistory
+.RData
+Rplots.pdf
+*.csv
+*.CSV
+knime_wyniki/
+wykresy/
+*.docx
